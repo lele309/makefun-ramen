@@ -4,4 +4,4 @@ TEXT = "Simmer chicken backs with ginger and dashi 45 minutes, season with soy, 
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
